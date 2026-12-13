@@ -1,0 +1,815 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Products | AGRIRISE CAPITAL
+{% endblock %}
+
+
+{% block content %}
+
+<section class="products-hero">
+
+    <div class="products-hero-background"></div>
+    <div class="products-hero-overlay"></div>
+
+    <div class="products-hero-container">
+
+        <div class="products-hero-content">
+
+            <div class="products-eyebrow">
+                <span></span>
+                OUR PRODUCTS
+            </div>
+
+            <h1>
+                Our <span>Products</span>
+
+                <svg class="products-leaf"
+                     viewBox="0 0 64 64"
+                     fill="none"
+                     aria-hidden="true">
+                    <path d="M8 52C8 25 25 9 55 8C54 37 38 54 8 52Z"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linejoin="round"/>
+                    <path d="M8 52C21 39 34 26 49 15"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linecap="round"/>
+                </svg>
+            </h1>
+
+            <p class="products-hero-description">
+                Quality cashew products sourced from trusted
+                farmers and suppliers in Tanzania.
+            </p>
+
+            <div class="products-hero-highlights">
+
+                <div class="product-highlight">
+                    <span class="highlight-icon">♕</span>
+                    <span>Premium Quality</span>
+                </div>
+
+                <div class="products-highlight-divider"></div>
+
+                <div class="product-highlight">
+                    <span class="highlight-icon">♧</span>
+                    <span>Responsibly Sourced</span>
+                </div>
+
+                <div class="products-highlight-divider"></div>
+
+                <div class="product-highlight">
+                    <span class="highlight-icon">◇</span>
+                    <span>Export Ready</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="products-hero-wave"></div>
+
+</section>
+
+
+<!-- OUR PRODUCT RANGE SECTION -->
+<section class="product-range-section">
+
+    <div class="product-range-container">
+
+        <!-- SECTION HEADING -->
+        <div class="product-range-heading">
+
+            <span class="product-range-eyebrow">
+                OUR PRODUCT RANGE
+            </span>
+
+            <h2>Cashew Products We Supply</h2>
+
+            <div class="product-heading-line"></div>
+
+            <p>
+                We trade and supply high-quality cashew products
+                to meet the needs of local and international markets.
+            </p>
+
+        </div>
+
+        <!-- PRODUCT CARDS -->
+        <div class="product-range-grid">
+
+            <!-- RAW CASHEW NUTS -->
+            <article class="range-card">
+
+                <div class="range-card-image">
+                    <img src="{% static 'images/raw.jpg' %}"
+                         alt="Raw cashew nuts">
+                    <span class="range-image-number">01</span>
+                </div>
+
+                <div class="range-card-content">
+
+                    <div class="range-card-accent"></div>
+
+                    <span class="range-category">RAW CASHEW</span>
+
+                    <h3>Raw Cashew Nuts</h3>
+
+                    <p>
+                        Sourced from farmers and suppliers, our raw
+                        cashew nuts are available for buyers seeking
+                        dependable supply and consistent quality.
+                    </p>
+
+                    <a href="{% url 'contact' %}" class="range-inquire-btn">
+                        <span>Inquire Now</span>
+                        <span class="range-btn-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- UNPEELED CASHEW KERNELS -->
+            <article class="range-card">
+
+                <div class="range-card-image">
+                    <img src="{% static 'images/unpeeled.jpg' %}"
+                         alt="Unpeeled cashew nut kernels with natural skin">
+                    <span class="range-image-number">02</span>
+                </div>
+
+                <div class="range-card-content">
+
+                    <div class="range-card-accent"></div>
+
+                    <span class="range-category">NATURAL SKIN KERNELS</span>
+
+                    <h3>Unpeeled Cashew Nut Kernels</h3>
+
+                    <p>
+                        Cashew kernels with their natural skin intact,
+                        carefully sourced and supplied to meet
+                        different buyer requirements.
+                    </p>
+
+                    <a href="{% url 'contact' %}" class="range-inquire-btn">
+                        <span>Inquire Now</span>
+                        <span class="range-btn-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+            <!-- PROCESSED CASHEW KERNELS -->
+            <article class="range-card">
+
+                <div class="range-card-image">
+                    <img src="{% static 'images/processed.jpg' %}"
+                         alt="Processed cashew kernels">
+                    <span class="range-image-number">03</span>
+                </div>
+
+                <div class="range-card-content">
+
+                    <div class="range-card-accent"></div>
+
+                    <span class="range-category">PROCESSED KERNELS</span>
+
+                    <h3>Processed Cashew Kernels</h3>
+
+                    <p>
+                        High-quality processed cashew kernels
+                        supplied for domestic and international
+                        market requirements.
+                    </p>
+
+                    <a href="{% url 'contact' %}" class="range-inquire-btn">
+                        <span>Inquire Now</span>
+                        <span class="range-btn-arrow">→</span>
+                    </a>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- END OUR PRODUCT RANGE SECTION -->
+
+<style>
+
+
+/* ======================================
+   AGRIRISE CAPITAL - PRODUCTS HERO
+====================================== */
+
+.products-hero {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #07351d;
+}
+
+/* BACKGROUND */
+
+.products-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image:
+        url("{% static 'images/contact-image.jpg' %}");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* OVERLAY */
+
+.products-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(3, 35, 17, .97) 0%,
+        rgba(3, 35, 17, .91) 35%,
+        rgba(3, 35, 17, .62) 58%,
+        rgba(3, 35, 17, .08) 100%
+    );
+}
+
+/* CONTAINER */
+
+.products-hero-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 80px 8% 120px;
+    box-sizing: border-box;
+}
+
+.products-hero-content {
+    max-width: 900px;
+}
+
+/* EYEBROW */
+
+.products-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #e6bd58;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+    margin-bottom: 24px;
+}
+
+.products-eyebrow span {
+    width: 70px;
+    height: 4px;
+    background: #e5bd58;
+}
+
+/* HEADING */
+
+.products-hero h1 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 16px;
+
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(65px, 7vw, 100px);
+    font-weight: 700;
+    line-height: 1.05;
+    margin: 0;
+}
+
+.products-hero h1 span {
+    color: #e6bd58;
+}
+
+.products-leaf {
+    width: 65px;
+    height: 65px;
+    color: #e6bd58;
+}
+
+/* DESCRIPTION */
+
+.products-hero-description {
+    max-width: 700px;
+    color: #f1f5ef;
+    font-size: 20px;
+    line-height: 1.8;
+    margin: 25px 0 40px;
+}
+
+/* HIGHLIGHTS */
+
+.products-hero-highlights {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.product-highlight {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.highlight-icon {
+    color: #e5bd58;
+    font-size: 34px;
+    line-height: 1;
+}
+
+.products-highlight-divider {
+    width: 1px;
+    height: 45px;
+    background: rgba(229, 189, 88, .55);
+}
+
+/* BOTTOM WAVE */
+
+.products-hero-wave {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 75px;
+    background: #d9b64f;
+
+    clip-path: polygon(
+        0 55%,
+        15% 5%,
+        35% 55%,
+        58% 90%,
+        80% 80%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+.products-hero-wave::after {
+    content: "";
+    position: absolute;
+    inset: 8px 0 0;
+    background: #ffffff;
+
+    clip-path: polygon(
+        0 55%,
+        15% 5%,
+        35% 55%,
+        58% 90%,
+        80% 80%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .products-hero {
+        min-height: 500px;
+    }
+
+    .products-hero-container {
+        padding: 75px 6% 110px;
+    }
+
+    .products-hero h1 {
+        font-size: 70px;
+    }
+
+    .products-hero-description {
+        font-size: 17px;
+        max-width: 580px;
+    }
+
+    .products-hero-highlights {
+        gap: 16px;
+    }
+
+    .product-highlight {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .products-hero {
+        min-height: 530px;
+    }
+
+    .products-hero-background {
+        background-position: 65% center;
+    }
+
+    .products-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(3, 35, 17, .96),
+            rgba(3, 35, 17, .84) 70%,
+            rgba(3, 35, 17, .48)
+        );
+    }
+
+    .products-hero-container {
+        padding: 65px 7% 105px;
+    }
+
+    .products-eyebrow {
+        font-size: 11px;
+        letter-spacing: 3px;
+        gap: 12px;
+    }
+
+    .products-eyebrow span {
+        width: 45px;
+        height: 3px;
+    }
+
+    .products-hero h1 {
+        font-size: clamp(46px, 11vw, 62px);
+        gap: 9px;
+    }
+
+    .products-leaf {
+        width: 38px;
+        height: 38px;
+    }
+
+    .products-hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+        margin: 22px 0 30px;
+    }
+
+    .products-hero-highlights {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .product-highlight {
+        font-size: 13px;
+    }
+
+    .highlight-icon {
+        font-size: 27px;
+    }
+
+    .products-highlight-divider {
+        display: none;
+    }
+
+    .products-hero-wave {
+        height: 55px;
+    }
+}
+
+
+/* ==========================================
+   AGRIRISE CAPITAL - PRODUCT RANGE
+========================================== */
+
+.product-range-section {
+    width: 100%;
+    padding: 85px 6% 105px;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.product-range-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* SECTION HEADING */
+
+.product-range-heading {
+    max-width: 850px;
+    margin: 0 auto 50px;
+    text-align: center;
+}
+
+.product-range-eyebrow {
+    display: inline-block;
+    color: #47763b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 13px;
+}
+
+.product-range-heading h2 {
+    color: #153d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(36px, 4vw, 50px);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: 0;
+}
+
+.product-heading-line {
+    width: 65px;
+    height: 4px;
+    background: #c49b45;
+    margin: 19px auto;
+}
+
+.product-range-heading p {
+    color: #687168;
+    font-size: 16px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* PRODUCT GRID */
+
+.product-range-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 28px;
+    align-items: stretch;
+}
+
+/* PRODUCT CARD */
+
+.range-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    background: #fbfcf9;
+    border: 1px solid #e5eae2;
+    border-radius: 13px;
+    overflow: hidden;
+
+    box-shadow: 0 7px 22px rgba(18, 55, 30, .055);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease,
+        border-color .35s ease;
+}
+
+.range-card:hover {
+    transform: translateY(-9px);
+    border-color: #c6a45b;
+    box-shadow: 0 20px 40px rgba(18, 55, 30, .12);
+}
+
+/* PRODUCT IMAGE */
+
+.range-card-image {
+    position: relative;
+    width: 100%;
+    height: 245px;
+    overflow: hidden;
+    background: #e9eee6;
+}
+
+.range-card-image img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform .65s ease;
+}
+
+.range-card:hover .range-card-image img {
+    transform: scale(1.055);
+}
+
+.range-image-number {
+    position: absolute;
+    top: 17px;
+    right: 17px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 39px;
+    height: 39px;
+    border-radius: 50%;
+
+    color: #ffffff;
+    background: rgba(15, 57, 30, .88);
+
+    font-family: Georgia, serif;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* CARD CONTENT */
+
+.range-card-content {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    padding: 25px 25px 27px;
+}
+
+.range-card-accent {
+    position: absolute;
+    top: 0;
+    left: 25px;
+    width: 85px;
+    height: 4px;
+    background: #c49b45;
+}
+
+.range-category {
+    color: #628052;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 1.8px;
+    margin: 0 0 9px;
+}
+
+.range-card h3 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 24px;
+    line-height: 1.28;
+    margin: 0 0 13px;
+}
+
+.range-card p {
+    color: #687168;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0 0 25px;
+}
+
+/* INQUIRE BUTTON */
+
+.range-inquire-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 25px;
+
+    width: fit-content;
+    min-width: 165px;
+    padding: 13px 17px;
+
+    color: #ffffff;
+    background: #075127;
+    border-radius: 6px;
+
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+
+    margin-top: auto;
+    transition: all .3s ease;
+}
+
+.range-inquire-btn:hover {
+    color: #ffffff;
+    background: #bd9745;
+    box-shadow: 0 8px 18px rgba(23, 61, 39, .13);
+}
+
+.range-btn-arrow {
+    font-size: 21px;
+    line-height: 1;
+    transition: transform .3s ease;
+}
+
+.range-inquire-btn:hover .range-btn-arrow {
+    transform: translateX(5px);
+}
+
+/* ==========================================
+   TABLET
+========================================== */
+
+@media (max-width: 1050px) {
+
+    .product-range-section {
+        padding: 75px 5%;
+    }
+
+    .product-range-grid {
+        gap: 19px;
+    }
+
+    .range-card-image {
+        height: 205px;
+    }
+
+    .range-card-content {
+        padding: 23px 19px 25px;
+    }
+
+    .range-card h3 {
+        font-size: 21px;
+    }
+
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media (max-width: 700px) {
+
+    .product-range-section {
+        padding: 65px 6%;
+    }
+
+    .product-range-heading {
+        margin-bottom: 35px;
+    }
+
+    .product-range-heading h2 {
+        font-size: 35px;
+    }
+
+    .product-range-heading p {
+        font-size: 14px;
+    }
+
+    .product-range-grid {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .range-card-image {
+        height: 250px;
+    }
+
+    .range-card-content {
+        padding: 25px 23px 27px;
+    }
+
+    .range-card h3 {
+        font-size: 24px;
+    }
+
+    .range-card p {
+        font-size: 14px;
+    }
+
+    .range-inquire-btn {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 400px) {
+
+    .product-range-heading h2 {
+        font-size: 31px;
+    }
+
+    .range-card-image {
+        height: 215px;
+    }
+
+}
+
+</style>
+
+{% endblock %}

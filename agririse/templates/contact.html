@@ -1,0 +1,1192 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+Contact Us | AGRIRISE CAPITAL
+{% endblock %}
+
+
+{% block content %}
+
+<!-- CONTACT HERO SECTION -->
+<section class="contact-hero">
+
+    <div class="contact-hero-background"></div>
+    <div class="contact-hero-overlay"></div>
+
+    <div class="contact-hero-container">
+
+        <div class="contact-hero-content">
+
+            <div class="contact-eyebrow">
+                <span class="eyebrow-line"></span>
+                <span>GET IN TOUCH</span>
+            </div>
+
+            <h1>
+                Contact <span>Us</span>
+
+                <svg class="contact-leaf"
+                     viewBox="0 0 64 64"
+                     fill="none"
+                     aria-hidden="true">
+                    <path d="M8 52C8 25 25 9 55 8C54 37 38 54 8 52Z"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linejoin="round"/>
+                    <path d="M8 52C21 39 34 26 49 15"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linecap="round"/>
+                </svg>
+            </h1>
+
+            <p class="contact-hero-description">
+                We're here to answer your questions, discuss business
+                opportunities and support your cashew supply needs.
+            </p>
+
+            <div class="contact-hero-features">
+
+                <!-- QUICK RESPONSE -->
+                <div class="contact-feature">
+
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M16 35V27C16 16 23 8 32 8C41 8 48 16 48 27V35"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                            <rect x="9" y="27" width="10" height="18"
+                                  rx="4"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"/>
+                            <rect x="45" y="27" width="10" height="18"
+                                  rx="4"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"/>
+                            <path d="M48 45C46 52 40 55 31 55H26"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                            <rect x="20" y="51" width="9" height="7"
+                                  rx="2"
+                                  stroke="currentColor"
+                                  stroke-width="2"/>
+                        </svg>
+                    </div>
+
+                    <span>Quick Response</span>
+
+                </div>
+
+                <div class="feature-divider"></div>
+
+                <!-- BUSINESS SUPPORT -->
+                <div class="contact-feature">
+
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M22 34L12 24L20 15L30 24"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M42 34L52 24L44 15L34 24"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                            <path d="M22 34L29 41C32 44 37 40 34 37L29 32"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                            <path d="M42 34L35 41C32 44 27 40 30 37L35 32"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                            <path d="M20 25L27 19L37 19L44 25"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                            <path d="M25 28L31 34M32 26L38 32M39 24L44 29"
+                                  stroke="currentColor"
+                                  stroke-width="2.4"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <span>Business Support</span>
+
+                </div>
+
+                <div class="feature-divider"></div>
+
+                <!-- RELIABLE PARTNERSHIP -->
+                <div class="contact-feature">
+
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M8 48C8 26 23 11 55 8C53 39 36 54 8 48Z"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linejoin="round"/>
+                            <path d="M8 48C23 34 36 21 49 12"
+                                  stroke="currentColor"
+                                  stroke-width="2.8"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <span>Reliable Partnership</span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="contact-hero-wave"></div>
+
+</section>
+<!-- END CONTACT HERO SECTION -->
+
+
+
+<!-- CONTACT INFORMATION SECTION -->
+<section class="contact-main-section">
+
+    <div class="contact-main-container">
+
+        <!-- LEFT: CONTACT FORM -->
+        <div class="contact-form-area">
+
+            <span class="contact-section-label">GET IN TOUCH</span>
+
+            <h2>Send Us a Message</h2>
+
+            <p class="contact-form-intro">
+                Have a question, proposal or business inquiry?
+                Fill in the form below and our team will get
+                back to you shortly.
+            </p>
+
+            <form class="agririse-contact-form"
+                  method="POST"
+                  action="{% url 'contact' %}">
+
+                {% csrf_token %}
+
+                <div class="contact-input-grid">
+
+                    <div class="contact-input-group">
+                        <span class="form-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <circle cx="12" cy="8" r="4"
+                                        stroke="currentColor"
+                                        stroke-width="1.8"/>
+                                <path d="M4 21C4 16.6 7.6 14 12 14C16.4 14 20 16.6 20 21"
+                                      stroke="currentColor"
+                                      stroke-width="1.8"
+                                      stroke-linecap="round"/>
+                            </svg>
+                        </span>
+
+                        <input type="text"
+                               name="name"
+                               placeholder="Your Full Name"
+                               autocomplete="name"
+                               required>
+                    </div>
+
+                    <div class="contact-input-group">
+                        <span class="form-icon">
+                            <svg viewBox="0 0 24 24" fill="none">
+                                <rect x="3" y="5" width="18" height="14"
+                                      rx="2"
+                                      stroke="currentColor"
+                                      stroke-width="1.8"/>
+                                <path d="M4 7L12 13L20 7"
+                                      stroke="currentColor"
+                                      stroke-width="1.8"
+                                      stroke-linecap="round"
+                                      stroke-linejoin="round"/>
+                            </svg>
+                        </span>
+
+                        <input type="email"
+                               name="email"
+                               placeholder="Your Email Address"
+                               autocomplete="email"
+                               required>
+                    </div>
+
+                </div>
+
+                <div class="contact-input-group full-width">
+                    <span class="form-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M6.5 3H10L12 8L9.5 10C10.7 12.5 12.5 14.3 15 15.5L17 13L22 15V18.5C22 20 20.8 21 19.5 21C10.4 21 3 13.6 3 4.5C3 3.7 4.5 3 6.5 3Z"
+                                  stroke="currentColor"
+                                  stroke-width="1.7"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+
+                    <input type="tel"
+                           name="phone"
+                           placeholder="Your Phone Number"
+                           autocomplete="tel">
+                </div>
+
+                <div class="contact-input-group full-width">
+                    <span class="form-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M20.5 13.5L13.5 20.5H5V12L12 5L20.5 13.5Z"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"
+                                  stroke-linejoin="round"/>
+                            <circle cx="15.5" cy="9.5" r="1.5"
+                                    stroke="currentColor"
+                                    stroke-width="1.5"/>
+                        </svg>
+                    </span>
+
+                    <select name="inquiry_type" required>
+                        <option value="" disabled selected>
+                            Select Inquiry Type
+                        </option>
+                        <option value="Raw Cashew Nuts">
+                            Raw Cashew Nuts
+                        </option>
+                        <option value="Processed Cashew Kernels">
+                            Processed Cashew Kernels
+                        </option>
+                        <option value="Cashew Supply">
+                            Cashew Supply
+                        </option>
+                        <option value="Buying and Trading">
+                            Buying and Trading
+                        </option>
+                        <option value="Business Partnership">
+                            Business Partnership
+                        </option>
+                        <option value="General Inquiry">
+                            General Inquiry
+                        </option>
+                    </select>
+
+                    <span class="select-arrow">⌄</span>
+                </div>
+
+                <div class="contact-input-group full-width message-group">
+                    <span class="form-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M4 5H20V17H9L4 21V5Z"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </span>
+
+                    <textarea name="message"
+                              placeholder="Your Message"
+                              rows="5"
+                              required></textarea>
+                </div>
+
+                <button type="submit" class="contact-submit-button">
+                    <svg viewBox="0 0 24 24" fill="none">
+                        <path d="M22 2L11 13"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linecap="round"/>
+                        <path d="M22 2L15 22L11 13L2 9L22 2Z"
+                              stroke="currentColor"
+                              stroke-width="2"
+                              stroke-linejoin="round"/>
+                    </svg>
+
+                    <span>Send Message</span>
+                </button>
+
+            </form>
+
+        </div>
+
+        <!-- RIGHT: CONTACT INFORMATION -->
+        <div class="contact-details-area">
+
+            <h3>Our Contact Information</h3>
+
+            <div class="contact-details-list">
+
+                <!-- ADDRESS -->
+                <div class="contact-detail-item">
+
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M20 10C20 15 12 22 12 22S4 15 4 10C4 5.6 7.6 2 12 2C16.4 2 20 5.6 20 10Z"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"/>
+                            <circle cx="12" cy="10" r="3"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h4>Address</h4>
+                        <p>
+                            Buguruni Street, Ilala,<br>
+                            Dar es Salaam, Tanzania
+                        </p>
+                    </div>
+
+                </div>
+
+                <!-- PHONE -->
+                <div class="contact-detail-item">
+
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <path d="M6.5 3H10L12 8L9.5 10C10.7 12.5 12.5 14.3 15 15.5L17 13L22 15V18.5C22 20 20.8 21 19.5 21C10.4 21 3 13.6 3 4.5C3 3.7 4.5 3 6.5 3Z"
+                                  stroke="currentColor"
+                                  stroke-width="1.7"
+                                  stroke-linecap="round"
+                                  stroke-linejoin="round"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h4>Phone</h4>
+                        <p>+255 768 094 059</p>
+                    </div>
+
+                </div>
+
+                <!-- EMAIL -->
+                <div class="contact-detail-item">
+
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <rect x="3" y="5" width="18" height="14"
+                                  rx="2"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"/>
+                            <path d="M4 7L12 13L20 7"
+                                  stroke="currentColor"
+                                  stroke-width="1.8"
+                                  stroke-linecap="round"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h4>Email</h4>
+                        <p>info@agririsecapital.com</p>
+                    </div>
+
+                </div>
+
+                <!-- WEBSITE -->
+                <div class="contact-detail-item">
+
+                    <div class="detail-icon">
+                        <svg viewBox="0 0 24 24" fill="none">
+                            <circle cx="12" cy="12" r="9"
+                                    stroke="currentColor"
+                                    stroke-width="1.8"/>
+                            <path d="M3 12H21M12 3C14.5 5.5 15.5 8.5 15.5 12C15.5 15.5 14.5 18.5 12 21M12 3C9.5 5.5 8.5 8.5 8.5 12C8.5 15.5 9.5 18.5 12 21"
+                                  stroke="currentColor"
+                                  stroke-width="1.5"/>
+                        </svg>
+                    </div>
+
+                    <div>
+                        <h4>Website</h4>
+                        <p>www.agririsecapital.com</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="contact-social-area">
+
+                <h4>Connect With Us</h4>
+
+                <div class="contact-social-links">
+
+                    <a href="#" aria-label="Facebook">
+                        f
+                    </a>
+
+                    <a href="#" aria-label="LinkedIn">
+                        in
+                    </a>
+
+                    <a href="#" aria-label="YouTube">
+                        ▶
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+<!-- END CONTACT INFORMATION SECTION -->
+
+<style>
+
+
+/* ==========================================
+   AGRIRISE CAPITAL - CONTACT HERO
+========================================== */
+
+.contact-hero {
+    position: relative;
+    width: 100%;
+    min-height: 570px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #07351d;
+}
+
+/* BACKGROUND IMAGE */
+
+.contact-hero-background {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image: url("{% static 'images/contact-image.jpg' %}");
+    background-size: cover;
+    background-position: center 48%;
+    background-repeat: no-repeat;
+
+    transform: scale(1.02);
+}
+
+/* DARK GREEN OVERLAY */
+
+.contact-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background:
+        linear-gradient(
+            90deg,
+            rgba(3, 35, 17, 0.97) 0%,
+            rgba(3, 35, 17, 0.91) 35%,
+            rgba(3, 35, 17, 0.65) 57%,
+            rgba(3, 35, 17, 0.10) 100%
+        );
+}
+
+/* CONTENT CONTAINER */
+
+.contact-hero-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: 0 auto;
+    padding: 85px 8% 115px;
+    box-sizing: border-box;
+}
+
+.contact-hero-content {
+    max-width: 900px;
+}
+
+/* EYEBROW */
+
+.contact-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #e6c15f;
+    font-size: 15px;
+    font-weight: 600;
+    letter-spacing: 4px;
+
+    margin-bottom: 25px;
+}
+
+.eyebrow-line {
+    width: 75px;
+    height: 4px;
+    background: #e5bc52;
+}
+
+/* MAIN HEADING */
+
+.contact-hero h1 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 18px;
+
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(65px, 7vw, 105px);
+    font-weight: 700;
+    line-height: 1.05;
+
+    margin: 0;
+}
+
+.contact-hero h1 span {
+    color: #e6bd58;
+}
+
+.contact-leaf {
+    width: 65px;
+    height: 65px;
+    color: #e6bd58;
+    margin-top: 8px;
+}
+
+/* DESCRIPTION */
+
+.contact-hero-description {
+    max-width: 780px;
+
+    color: #f2f5ef;
+    font-size: 20px;
+    line-height: 1.8;
+    font-weight: 400;
+
+    margin: 25px 0 42px;
+}
+
+/* FEATURES */
+
+.contact-hero-features {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.contact-feature {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+}
+
+.feature-icon {
+    width: 48px;
+    height: 48px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #e5bd58;
+    flex-shrink: 0;
+}
+
+.feature-icon svg {
+    width: 43px;
+    height: 43px;
+}
+
+.contact-feature span {
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.feature-divider {
+    width: 1px;
+    height: 48px;
+    background: rgba(226, 190, 89, 0.55);
+}
+
+/* BOTTOM WAVE */
+
+.contact-hero-wave {
+    position: absolute;
+    bottom: -1px;
+    left: 0;
+    width: 100%;
+    height: 85px;
+    background: #d8b64f;
+
+    clip-path: polygon(
+        0 35%,
+        14% 0,
+        33% 38%,
+        53% 76%,
+        75% 82%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+.contact-hero-wave::after {
+    content: "";
+    position: absolute;
+    inset: 8px 0 0;
+    background: #ffffff;
+
+    clip-path: polygon(
+        0 35%,
+        14% 0,
+        33% 38%,
+        53% 76%,
+        75% 82%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* ==========================================
+   TABLET RESPONSIVE
+========================================== */
+
+@media (max-width: 900px) {
+
+    .contact-hero {
+        min-height: 520px;
+    }
+
+    .contact-hero-container {
+        padding: 75px 6% 110px;
+    }
+
+    .contact-hero h1 {
+        font-size: 72px;
+    }
+
+    .contact-hero-description {
+        max-width: 620px;
+        font-size: 17px;
+    }
+
+    .contact-hero-features {
+        gap: 18px;
+    }
+
+    .contact-feature span {
+        font-size: 13px;
+    }
+
+    .feature-divider {
+        height: 38px;
+    }
+}
+
+/* ==========================================
+   MOBILE RESPONSIVE
+========================================== */
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        min-height: 550px;
+        align-items: center;
+    }
+
+    .contact-hero-background {
+        background-position: 65% center;
+    }
+
+    .contact-hero-overlay {
+        background:
+            linear-gradient(
+                90deg,
+                rgba(3, 35, 17, 0.96) 0%,
+                rgba(3, 35, 17, 0.88) 65%,
+                rgba(3, 35, 17, 0.52) 100%
+            );
+    }
+
+    .contact-hero-container {
+        padding: 65px 7% 115px;
+    }
+
+    .contact-eyebrow {
+        font-size: 11px;
+        letter-spacing: 3px;
+        gap: 12px;
+        margin-bottom: 22px;
+    }
+
+    .eyebrow-line {
+        width: 45px;
+        height: 3px;
+    }
+
+    .contact-hero h1 {
+        font-size: clamp(48px, 12vw, 65px);
+        gap: 10px;
+    }
+
+    .contact-leaf {
+        width: 38px;
+        height: 38px;
+    }
+
+    .contact-hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+        margin: 23px 0 30px;
+    }
+
+    .contact-hero-features {
+        display: flex;
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .contact-feature {
+        gap: 13px;
+    }
+
+    .feature-icon {
+        width: 35px;
+        height: 35px;
+    }
+
+    .feature-icon svg {
+        width: 32px;
+        height: 32px;
+    }
+
+    .contact-feature span {
+        font-size: 13px;
+    }
+
+    .feature-divider {
+        display: none;
+    }
+
+    .contact-hero-wave {
+        height: 55px;
+    }
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 360px) {
+
+    .contact-hero h1 {
+        font-size: 45px;
+    }
+
+    .contact-hero-container {
+        padding-left: 6%;
+        padding-right: 6%;
+    }
+
+    .contact-hero-description {
+        font-size: 14px;
+    }
+}
+
+
+
+/* ========================================
+   CONTACT FORM & INFORMATION SECTION
+======================================== */
+
+.contact-main-section {
+    width: 100%;
+    padding: 90px 7%;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.contact-main-container {
+    max-width: 1400px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: 1.15fr 0.85fr;
+    gap: 75px;
+    align-items: start;
+}
+
+/* LEFT SIDE */
+
+.contact-form-area {
+    width: 100%;
+}
+
+.contact-section-label {
+    color: #47783b;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-form-area h2 {
+    color: #143d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 4vw, 49px);
+    line-height: 1.2;
+    margin: 12px 0 12px;
+}
+
+.contact-form-intro {
+    color: #657067;
+    font-size: 16px;
+    line-height: 1.8;
+    max-width: 580px;
+    margin: 0 0 28px;
+}
+
+/* FORM */
+
+.agririse-contact-form {
+    width: 100%;
+}
+
+.contact-input-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+}
+
+.contact-input-group {
+    position: relative;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 54px;
+    margin-bottom: 14px;
+
+    border: 1px solid #d9ded8;
+    border-radius: 7px;
+    background: #ffffff;
+
+    transition: border-color .3s ease,
+                box-shadow .3s ease;
+
+    box-sizing: border-box;
+}
+
+.contact-input-group:focus-within {
+    border-color: #477b43;
+    box-shadow: 0 0 0 3px rgba(71, 123, 67, .09);
+}
+
+.form-icon {
+    width: 52px;
+    min-width: 52px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #326b36;
+}
+
+.form-icon svg {
+    width: 23px;
+    height: 23px;
+}
+
+.contact-input-group input,
+.contact-input-group select,
+.contact-input-group textarea {
+    width: 100%;
+    height: 100%;
+    min-width: 0;
+    border: none;
+    outline: none;
+    background: transparent;
+
+    color: #27362b;
+    font-family: inherit;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+
+.contact-input-group input::placeholder,
+.contact-input-group textarea::placeholder {
+    color: #777f78;
+}
+
+.contact-input-group input {
+    padding: 0 15px 0 0;
+}
+
+.contact-input-group select {
+    appearance: none;
+    padding: 0 38px 0 0;
+    cursor: pointer;
+}
+
+.contact-input-group select:invalid {
+    color: #777f78;
+}
+
+.select-arrow {
+    position: absolute;
+    right: 17px;
+    color: #253b2b;
+    font-size: 24px;
+    pointer-events: none;
+}
+
+.full-width {
+    width: 100%;
+}
+
+/* MESSAGE */
+
+.message-group {
+    min-height: 145px;
+    align-items: flex-start;
+}
+
+.message-group .form-icon {
+    padding-top: 15px;
+}
+
+.contact-input-group textarea {
+    padding: 17px 15px 15px 0;
+    resize: vertical;
+    min-height: 140px;
+}
+
+/* BUTTON */
+
+.contact-submit-button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+
+    min-width: 225px;
+    padding: 16px 26px;
+
+    background: #075127;
+    border: none;
+    border-radius: 7px;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 700;
+    font-family: inherit;
+
+    cursor: pointer;
+    transition: all .3s ease;
+}
+
+.contact-submit-button svg {
+    width: 21px;
+    height: 21px;
+}
+
+.contact-submit-button:hover {
+    background: #bd9745;
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(23, 61, 39, .14);
+}
+
+/* RIGHT SIDE */
+
+.contact-details-area {
+    border-left: 1px solid #e4e8e2;
+    padding-left: 65px;
+    min-height: 510px;
+}
+
+.contact-details-area > h3 {
+    color: #143d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 34px;
+    line-height: 1.25;
+    margin: 8px 0 28px;
+}
+
+.contact-details-list {
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+.contact-detail-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.detail-icon {
+    width: 57px;
+    height: 57px;
+    min-width: 57px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    color: #28622f;
+    background: #edf4e8;
+    border-radius: 50%;
+}
+
+.detail-icon svg {
+    width: 27px;
+    height: 27px;
+}
+
+.contact-detail-item h4 {
+    color: #183d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 18px;
+    margin: 0 0 4px;
+}
+
+.contact-detail-item p {
+    color: #303b33;
+    font-size: 15px;
+    line-height: 1.65;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* SOCIAL LINKS */
+
+.contact-social-area {
+    border-top: 1px solid #e1e6df;
+    margin-top: 30px;
+    padding-top: 25px;
+}
+
+.contact-social-area h4 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 21px;
+    margin: 0 0 20px;
+}
+
+.contact-social-links {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+.contact-social-links a {
+    width: 46px;
+    height: 46px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+    background: #174b2c;
+    color: #ffffff;
+
+    text-decoration: none;
+    font-size: 19px;
+    font-weight: 700;
+
+    transition: all .3s ease;
+}
+
+.contact-social-links a:hover {
+    background: #bd9745;
+    transform: translateY(-4px);
+}
+
+/* ========================================
+   TABLET RESPONSIVE
+======================================== */
+
+@media (max-width: 1000px) {
+
+    .contact-main-section {
+        padding: 75px 5%;
+    }
+
+    .contact-main-container {
+        gap: 40px;
+        grid-template-columns: 1fr 0.9fr;
+    }
+
+    .contact-details-area {
+        padding-left: 35px;
+    }
+
+    .contact-details-area > h3 {
+        font-size: 29px;
+    }
+
+}
+
+/* ========================================
+   MOBILE RESPONSIVE
+======================================== */
+
+@media (max-width: 700px) {
+
+    .contact-main-section {
+        padding: 60px 6%;
+    }
+
+    .contact-main-container {
+        grid-template-columns: 1fr;
+        gap: 50px;
+    }
+
+    .contact-form-area h2 {
+        font-size: 37px;
+    }
+
+    .contact-form-intro {
+        font-size: 14px;
+    }
+
+    .contact-input-grid {
+        grid-template-columns: 1fr;
+        gap: 0;
+    }
+
+    .contact-details-area {
+        border-left: none;
+        border-top: 1px solid #e4e8e2;
+        padding: 40px 0 0;
+        min-height: auto;
+    }
+
+    .contact-details-area > h3 {
+        font-size: 29px;
+    }
+
+    .contact-detail-item {
+        gap: 15px;
+    }
+
+    .detail-icon {
+        width: 49px;
+        height: 49px;
+        min-width: 49px;
+    }
+
+    .contact-detail-item p {
+        font-size: 14px;
+    }
+
+    .contact-submit-button {
+        width: 100%;
+    }
+
+}
+
+</style>
+
+{% endblock %}

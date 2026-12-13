@@ -1,0 +1,1661 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}
+About Us | AGRIRISE CAPITAL
+{% endblock %}
+
+
+{% block content %}
+
+
+
+<!-- ABOUT HERO SECTION -->
+<section class="about-hero">
+
+    <div class="about-hero-bg"></div>
+    <div class="about-hero-overlay"></div>
+
+    <div class="about-hero-container">
+
+        <div class="about-hero-content">
+
+            <div class="about-eyebrow">
+                <span class="about-eyebrow-line"></span>
+                ABOUT US
+            </div>
+
+            <h1>
+                About <span>Us</span>
+
+                <svg class="about-leaf"
+                     viewBox="0 0 64 64"
+                     fill="none">
+                    <path d="M8 52C8 25 25 9 55 8C54 37 38 54 8 52Z"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linejoin="round"/>
+                    <path d="M8 52C21 39 34 26 49 15"
+                          stroke="currentColor"
+                          stroke-width="2.5"
+                          stroke-linecap="round"/>
+                </svg>
+            </h1>
+
+            <p class="about-hero-description">
+                AGRIRISE CAPITAL is a Tanzanian company in the
+                cashew value chain, connecting local producers
+                with domestic and international markets.
+            </p>
+
+            <div class="about-hero-highlights">
+
+                <div class="about-hero-item">
+                    <span class="about-highlight-icon">♧</span>
+                    <span>Local Sourcing</span>
+                </div>
+
+                <div class="about-highlight-divider"></div>
+
+                <div class="about-hero-item">
+                    <span class="about-highlight-icon">◇</span>
+                    <span>Quality Products</span>
+                </div>
+
+                <div class="about-highlight-divider"></div>
+
+                <div class="about-hero-item">
+                    <span class="about-highlight-icon">◎</span>
+                    <span>Market Connections</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <div class="about-hero-wave"></div>
+
+</section>
+<!-- END ABOUT HERO SECTION -->
+
+
+
+<!-- OUR COMPANY SECTION -->
+<section class="company-section">
+    <div class="company-container">
+
+        <div class="company-image-wrapper">
+            <img src="{% static 'images/cashewnut-farmer2.jpg' %}"
+                 alt="Cashew farmer harvesting cashew fruits">
+
+            <div class="image-caption">
+                <span class="caption-line"></span>
+                <span>Connecting Farmers to Opportunities</span>
+            </div>
+        </div>
+
+        <div class="company-content">
+
+            <span class="section-eyebrow">OUR COMPANY</span>
+
+            <h2>
+                A Trusted Partner in the
+                <span>Cashew Value Chain</span>
+            </h2>
+
+            <div class="company-gold-line"></div>
+
+            <p class="company-intro">
+                AGRIRISE CAPITAL is a Tanzanian company focused on
+                the sourcing, buying, selling and supply of raw
+                cashew nuts and processed cashew kernels.
+            </p>
+
+            <p>
+                We work closely with farmers, suppliers and buyers
+                to create reliable connections between cashew
+                producers and local and international markets.
+            </p>
+
+            <p>
+                Our approach is built around dependable supply,
+                quality products, transparent business relationships
+                and long-term partnerships that create value across
+                the cashew industry.
+            </p>
+
+            <div class="company-highlights">
+
+                <div class="company-highlight">
+                    <span class="highlight-number">01</span>
+                    <div>
+                        <h4>Reliable Sourcing</h4>
+                        <p>Building strong connections with cashew suppliers.</p>
+                    </div>
+                </div>
+
+                <div class="company-highlight">
+                    <span class="highlight-number">02</span>
+                    <div>
+                        <h4>Market Connections</h4>
+                        <p>Connecting quality cashew products with buyers.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <a href="{% url 'product' %}" class="company-button">
+                Explore Our Products
+                <span>→</span>
+            </a>
+
+        </div>
+
+    </div>
+</section>
+<!-- END OUR COMPANY SECTION -->
+
+
+<!-- VISION, MISSION & VALUES SECTION -->
+<section class="vmv-section">
+    <div class="vmv-container">
+
+        <div class="vmv-heading">
+            <span class="vmv-eyebrow">WHAT GUIDES US</span>
+            <h2>Our Vision, Mission <span>& Values</span></h2>
+            <p>
+                The principles that shape our work, guide our decisions
+                and define the partnerships we build.
+            </p>
+            <div class="vmv-heading-line"></div>
+        </div>
+
+        <div class="vmv-grid">
+
+            <!-- VISION -->
+            <div class="vmv-card">
+                <div class="vmv-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <circle cx="29" cy="29" r="20"
+                                stroke="currentColor" stroke-width="2.5"/>
+                        <circle cx="29" cy="29" r="11"
+                                stroke="currentColor" stroke-width="2.5"/>
+                        <circle cx="29" cy="29" r="3"
+                                fill="currentColor"/>
+                        <path d="M29 29L52 6M42 6H52V16"
+                              stroke="currentColor" stroke-width="2.5"
+                              stroke-linecap="round" stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <span class="vmv-number">01</span>
+                <h3>Our Vision</h3>
+                <p>
+                    To become a trusted Tanzanian partner in the
+                    cashew trade, connecting local supply with
+                    global markets.
+                </p>
+                <div class="vmv-card-line"></div>
+            </div>
+
+            <!-- MISSION -->
+            <div class="vmv-card vmv-card-featured">
+                <div class="vmv-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <path d="M8 19L32 7L56 19L32 31L8 19Z"
+                              stroke="currentColor" stroke-width="2.5"
+                              stroke-linejoin="round"/>
+                        <path d="M8 32L32 44L56 32M8 45L32 57L56 45"
+                              stroke="currentColor" stroke-width="2.5"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <span class="vmv-number">02</span>
+                <h3>Our Mission</h3>
+                <p>
+                    To connect farmers, suppliers and buyers through
+                    dependable sourcing, trading and supply of
+                    quality cashew products.
+                </p>
+                <div class="vmv-card-line"></div>
+            </div>
+
+            <!-- VALUES -->
+            <div class="vmv-card">
+                <div class="vmv-icon">
+                    <svg viewBox="0 0 64 64" fill="none">
+                        <path d="M32 7L57 16L32 56L7 16L32 7Z"
+                              stroke="currentColor" stroke-width="2.5"
+                              stroke-linejoin="round"/>
+                        <path d="M7 16H57M22 16L32 56L42 16M22 16L32 7L42 16"
+                              stroke="currentColor" stroke-width="2"
+                              stroke-linejoin="round"/>
+                    </svg>
+                </div>
+
+                <span class="vmv-number">03</span>
+                <h3>Our Core Values</h3>
+                <p>
+                    Integrity, reliability, quality, transparency,
+                    growth and long-term partnerships guide
+                    everything we do.
+                </p>
+                <div class="vmv-card-line"></div>
+            </div>
+
+        </div>
+    </div>
+</section>
+<!-- END VISION, MISSION & VALUES SECTION -->
+
+
+<!-- OUR CORE BUSINESS SECTION -->
+<section class="core-business-section">
+    <div class="core-business-container">
+
+        <div class="core-business-heading">
+            <span class="core-business-eyebrow">WHAT WE DO</span>
+
+            <h2>Our Core <span>Business</span></h2>
+
+            <div class="core-business-divider"></div>
+
+            <p>
+                We focus on cashew trading and supply, connecting
+                quality products, trusted suppliers and buyers
+                across local and international markets.
+            </p>
+        </div>
+
+        <div class="business-grid">
+
+            <!-- RAW CASHEW NUTS -->
+            <div class="business-card">
+                <div class="business-card-top">
+                    <div class="business-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M42 8C30 7 18 17 12 29C6 41 12 53 25 54C39 55 51 42 52 29C53 17 49 10 42 8Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                            <path d="M39 17C40 26 31 35 22 39"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="business-number">01</span>
+                </div>
+
+                <h3>Raw Cashew Nuts</h3>
+
+                <p>
+                    Sourcing, purchasing and trading raw cashew nuts
+                    while building reliable supply connections
+                    with farmers and suppliers.
+                </p>
+
+                <div class="business-card-footer">
+                    <span>Raw Cashew Trading</span>
+                    <span class="business-arrow">↗</span>
+                </div>
+            </div>
+
+            <!-- PROCESSED KERNELS -->
+            <div class="business-card">
+                <div class="business-card-top">
+                    <div class="business-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M42 8C30 7 18 17 12 29C6 41 12 53 25 54C39 55 51 42 52 29C53 17 49 10 42 8Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                            <path d="M39 17C40 26 31 35 22 39"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                            <path d="M46 12L52 6" stroke="#bd9847"
+                                stroke-width="3" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="business-number">02</span>
+                </div>
+
+                <h3>Processed Kernels</h3>
+
+                <p>
+                    Supplying processed cashew kernels for domestic
+                    and international markets, serving different
+                    buyer requirements.
+                </p>
+
+                <div class="business-card-footer">
+                    <span>Cashew Kernel Supply</span>
+                    <span class="business-arrow">↗</span>
+                </div>
+            </div>
+
+            <!-- SOURCING & BUYING -->
+            <div class="business-card">
+                <div class="business-card-top">
+                    <div class="business-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M22 34L15 27C12 24 16 19 20 21L27 26L34 19C37 16 42 20 39 24L34 30"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M27 26L39 38L47 30C50 27 55 31 52 35L42 47C39 50 35 50 32 47L22 37"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round" stroke-linejoin="round"/>
+                            <path d="M12 31L22 41M43 16L50 22"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <span class="business-number">03</span>
+                </div>
+
+                <h3>Sourcing & Buying</h3>
+
+                <p>
+                    Working closely with farmers and suppliers
+                    to source cashew products and support
+                    dependable procurement.
+                </p>
+
+                <div class="business-card-footer">
+                    <span>Supplier Partnerships</span>
+                    <span class="business-arrow">↗</span>
+                </div>
+            </div>
+
+            <!-- TRADE & SUPPLY -->
+            <div class="business-card">
+                <div class="business-card-top">
+                    <div class="business-icon">
+                        <svg viewBox="0 0 64 64" fill="none">
+                            <path d="M5 17H39V43H5V17Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round"/>
+                            <path d="M39 26H49L58 35V43H39V26Z"
+                                stroke="currentColor" stroke-width="3"
+                                stroke-linejoin="round"/>
+                            <circle cx="17" cy="46" r="5"
+                                stroke="currentColor" stroke-width="3"/>
+                            <circle cx="48" cy="46" r="5"
+                                stroke="currentColor" stroke-width="3"/>
+                        </svg>
+                    </div>
+                    <span class="business-number">04</span>
+                </div>
+
+                <h3>Trade & Supply</h3>
+
+                <p>
+                    Connecting cashew products with buyers through
+                    organised trading and supply for local
+                    and international markets.
+                </p>
+
+                <div class="business-card-footer">
+                    <span>Market Connections</span>
+                    <span class="business-arrow">↗</span>
+                </div>
+            </div>
+
+        </div>
+
+        <div class="core-business-bottom">
+            <div>
+                <span class="bottom-label">OUR COMMITMENT</span>
+                <h3>Growing Value. Connecting Markets.</h3>
+            </div>
+
+            <p>
+                Building meaningful connections throughout the
+                cashew value chain.
+            </p>
+        </div>
+
+    </div>
+</section>
+<!-- END OUR CORE BUSINESS SECTION -->
+
+
+
+<!-- GROWING TANZANIA'S CASHEW POTENTIAL -->
+<section class="cashew-potential-section">
+    <div class="cashew-potential-overlay">
+        <div class="cashew-potential-container">
+
+            <span class="potential-eyebrow">
+                SUSTAINABLE CASHEW FARMING
+            </span>
+
+            <h2>
+                Growing Tanzania’s
+                <span>Cashew Potential</span>
+            </h2>
+
+            <div class="potential-gold-line"></div>
+
+            <p>
+                We are committed to supporting a strong and
+                sustainable cashew value chain that creates
+                opportunities for farmers, businesses and markets.
+            </p>
+
+        </div>
+    </div>
+</section>
+<!-- END CASHEW POTENTIAL SECTION -->
+
+
+<style>
+
+
+
+/* ======================================
+   AGRIRISE CAPITAL - ABOUT HERO
+====================================== */
+
+.about-hero {
+    position: relative;
+    width: 100%;
+    min-height: 560px;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    isolation: isolate;
+    background: #06351c;
+}
+
+/* BACKGROUND IMAGE */
+
+.about-hero-bg {
+    position: absolute;
+    inset: 0;
+    z-index: -2;
+
+    background-image:
+        url("{% static 'images/cashew-farm.png' %}");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* GREEN OVERLAY */
+
+.about-hero-overlay {
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+
+    background: linear-gradient(
+        90deg,
+        rgba(3, 35, 17, .97) 0%,
+        rgba(3, 35, 17, .91) 36%,
+        rgba(3, 35, 17, .65) 58%,
+        rgba(3, 35, 17, .08) 100%
+    );
+}
+
+/* CONTENT */
+
+.about-hero-container {
+    width: 100%;
+    max-width: 1500px;
+    margin: auto;
+    padding: 80px 8% 125px;
+    box-sizing: border-box;
+}
+
+.about-hero-content {
+    max-width: 950px;
+}
+
+/* EYEBROW */
+
+.about-eyebrow {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+
+    color: #e6bd58;
+    font-size: 14px;
+    font-weight: 700;
+    letter-spacing: 4px;
+
+    margin-bottom: 25px;
+}
+
+.about-eyebrow-line {
+    width: 70px;
+    height: 4px;
+    background: #e6bd58;
+}
+
+/* HEADING */
+
+.about-hero h1 {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 15px;
+
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(65px, 7vw, 100px);
+    font-weight: 700;
+    line-height: 1.05;
+
+    margin: 0;
+}
+
+.about-hero h1 span {
+    color: #e6bd58;
+}
+
+.about-leaf {
+    width: 62px;
+    height: 62px;
+    color: #e6bd58;
+}
+
+/* DESCRIPTION */
+
+.about-hero-description {
+    max-width: 790px;
+    color: #f2f5ef;
+    font-size: 19px;
+    line-height: 1.8;
+    margin: 27px 0 40px;
+}
+
+/* HIGHLIGHTS */
+
+.about-hero-highlights {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 24px;
+}
+
+.about-hero-item {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+.about-highlight-icon {
+    color: #e6bd58;
+    font-size: 33px;
+    line-height: 1;
+}
+
+.about-highlight-divider {
+    width: 1px;
+    height: 45px;
+    background: rgba(230, 189, 88, .55);
+}
+
+/* GOLD WAVE */
+
+.about-hero-wave {
+    position: absolute;
+    left: 0;
+    bottom: -1px;
+    width: 100%;
+    height: 78px;
+    background: #d9b64f;
+
+    clip-path: polygon(
+        0 55%,
+        15% 5%,
+        35% 55%,
+        58% 90%,
+        80% 80%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+.about-hero-wave::after {
+    content: "";
+    position: absolute;
+    inset: 8px 0 0;
+    background: #ffffff;
+
+    clip-path: polygon(
+        0 55%,
+        15% 5%,
+        35% 55%,
+        58% 90%,
+        80% 80%,
+        100% 0,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .about-hero {
+        min-height: 510px;
+    }
+
+    .about-hero-container {
+        padding: 75px 6% 115px;
+    }
+
+    .about-hero h1 {
+        font-size: 70px;
+    }
+
+    .about-hero-description {
+        font-size: 17px;
+        max-width: 600px;
+    }
+
+    .about-hero-highlights {
+        gap: 15px;
+    }
+
+    .about-hero-item {
+        font-size: 13px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+
+    .about-hero {
+        min-height: 540px;
+    }
+
+    .about-hero-bg {
+        background-position: 65% center;
+    }
+
+    .about-hero-overlay {
+        background: linear-gradient(
+            90deg,
+            rgba(3, 35, 17, .96) 0%,
+            rgba(3, 35, 17, .86) 70%,
+            rgba(3, 35, 17, .50) 100%
+        );
+    }
+
+    .about-hero-container {
+        padding: 65px 7% 110px;
+    }
+
+    .about-eyebrow {
+        font-size: 11px;
+        letter-spacing: 3px;
+        gap: 12px;
+    }
+
+    .about-eyebrow-line {
+        width: 45px;
+        height: 3px;
+    }
+
+    .about-hero h1 {
+        font-size: clamp(48px, 11vw, 65px);
+        gap: 9px;
+    }
+
+    .about-leaf {
+        width: 38px;
+        height: 38px;
+    }
+
+    .about-hero-description {
+        font-size: 15px;
+        line-height: 1.8;
+        margin: 22px 0 30px;
+    }
+
+    .about-hero-highlights {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 14px;
+    }
+
+    .about-hero-item {
+        font-size: 13px;
+    }
+
+    .about-highlight-icon {
+        font-size: 27px;
+    }
+
+    .about-highlight-divider {
+        display: none;
+    }
+
+    .about-hero-wave {
+        height: 55px;
+    }
+}
+
+
+
+/* =================================
+   OUR COMPANY SECTION
+================================= */
+
+.company-section {
+    width: 100%;
+    padding: 100px 6%;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.company-container {
+    max-width: 1400px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.08fr 0.92fr;
+    align-items: center;
+    gap: 75px;
+}
+
+/* IMAGE */
+
+.company-image-wrapper {
+    position: relative;
+    width: 100%;
+    height: 590px;
+    border-radius: 12px;
+    overflow: hidden;
+    background: #e8eee8;
+}
+
+.company-image-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center;
+    display: block;
+    transition: transform 0.7s ease;
+}
+
+.company-image-wrapper:hover img {
+    transform: scale(1.04);
+}
+
+.image-caption {
+    position: absolute;
+    left: 25px;
+    bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 13px 19px;
+    background: rgba(5, 35, 17, 0.88);
+    color: white;
+    font-size: 13px;
+    font-weight: 500;
+    border-radius: 4px;
+}
+
+.caption-line {
+    width: 25px;
+    height: 2px;
+    background: #d6ad45;
+}
+
+/* CONTENT */
+
+.company-content {
+    max-width: 570px;
+}
+
+.section-eyebrow {
+    display: inline-block;
+    color: #52734d;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 2.5px;
+    margin-bottom: 20px;
+}
+
+.company-content h2 {
+    color: #153b25;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 4vw, 53px);
+    font-weight: 700;
+    line-height: 1.13;
+    margin: 0;
+}
+
+.company-content h2 span {
+    color: #b18a36;
+}
+
+.company-gold-line {
+    width: 75px;
+    height: 4px;
+    background: #c39a43;
+    margin: 25px 0;
+}
+
+.company-content > p {
+    color: #606a61;
+    font-size: 15px;
+    line-height: 1.85;
+    margin-bottom: 16px;
+}
+
+.company-content .company-intro {
+    color: #293c30;
+    font-size: 17px;
+    font-weight: 500;
+    line-height: 1.75;
+}
+
+/* HIGHLIGHTS */
+
+.company-highlights {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 22px;
+    margin-top: 30px;
+    padding-top: 25px;
+    border-top: 1px solid #e6e9e4;
+}
+
+.company-highlight {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+}
+
+.highlight-number {
+    color: #b18a36;
+    font-family: Georgia, serif;
+    font-size: 25px;
+    font-weight: 700;
+}
+
+.company-highlight h4 {
+    color: #173d27;
+    font-size: 14px;
+    margin: 3px 0 7px;
+}
+
+.company-highlight p {
+    color: #778078;
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 0;
+}
+
+/* BUTTON */
+
+.company-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 25px;
+    margin-top: 32px;
+    padding: 16px 25px;
+    background: #174b2c;
+    color: #ffffff;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 600;
+    border-radius: 4px;
+    transition: all 0.3s ease;
+}
+
+.company-button span {
+    font-size: 21px;
+    transition: transform 0.3s ease;
+}
+
+.company-button:hover {
+    background: #c19a45;
+    color: #ffffff;
+}
+
+.company-button:hover span {
+    transform: translateX(5px);
+}
+
+/* TABLET */
+
+@media (max-width: 1000px) {
+    .company-section {
+        padding: 75px 5%;
+    }
+
+    .company-container {
+        gap: 40px;
+        grid-template-columns: 1fr 1fr;
+    }
+
+    .company-image-wrapper {
+        height: 500px;
+    }
+
+    .company-content h2 {
+        font-size: 39px;
+    }
+
+    .company-highlights {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .company-section {
+        padding: 60px 6%;
+    }
+
+    .company-container {
+        grid-template-columns: 1fr;
+        gap: 38px;
+    }
+
+    .company-image-wrapper {
+        height: 380px;
+    }
+
+    .company-content {
+        max-width: 100%;
+    }
+
+    .company-content h2 {
+        font-size: 39px;
+    }
+
+    .company-content .company-intro {
+        font-size: 16px;
+    }
+
+    .company-highlights {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+@media (max-width: 420px) {
+    .company-image-wrapper {
+        height: 300px;
+    }
+
+    .company-content h2 {
+        font-size: 34px;
+    }
+
+    .image-caption {
+        left: 12px;
+        bottom: 12px;
+        font-size: 11px;
+    }
+}
+
+
+
+/* =====================================
+   VISION, MISSION & CORE VALUES
+===================================== */
+
+.vmv-section {
+    width: 100%;
+    padding: 100px 6%;
+    background: #f7f8f3;
+    box-sizing: border-box;
+}
+
+.vmv-container {
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+/* HEADING */
+
+.vmv-heading {
+    text-align: center;
+    max-width: 680px;
+    margin: 0 auto 55px;
+}
+
+.vmv-eyebrow {
+    display: inline-block;
+    color: #638052;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.vmv-heading h2 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(34px, 4vw, 48px);
+    line-height: 1.2;
+    margin: 0 0 15px;
+}
+
+.vmv-heading h2 span {
+    color: #b18a36;
+}
+
+.vmv-heading p {
+    color: #68736a;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+.vmv-heading-line {
+    width: 60px;
+    height: 3px;
+    background: #c49b45;
+    margin: 22px auto 0;
+}
+
+/* CARDS GRID */
+
+.vmv-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 27px;
+    align-items: stretch;
+}
+
+/* INDIVIDUAL CARD */
+
+.vmv-card {
+    position: relative;
+    min-height: 330px;
+    padding: 38px 32px 35px;
+    background: #ffffff;
+    border: 1px solid #e9ede6;
+    border-radius: 9px;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: transform .35s ease,
+                box-shadow .35s ease,
+                border-color .35s ease;
+}
+
+.vmv-card:hover {
+    transform: translateY(-8px);
+    border-color: #d4bd83;
+    box-shadow: 0 18px 45px rgba(22, 57, 35, .09);
+}
+
+.vmv-card-featured {
+    background: #173d27;
+    border-color: #173d27;
+}
+
+.vmv-card-featured:hover {
+    border-color: #c49b45;
+}
+
+/* ICON */
+
+.vmv-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #28603a;
+    background: #edf4eb;
+    border-radius: 50%;
+    margin-bottom: 27px;
+}
+
+.vmv-icon svg {
+    width: 39px;
+    height: 39px;
+}
+
+.vmv-card-featured .vmv-icon {
+    color: #e0bd69;
+    background: rgba(255, 255, 255, .10);
+}
+
+/* CARD TEXT */
+
+.vmv-number {
+    position: absolute;
+    top: 39px;
+    right: 30px;
+    color: #dce6da;
+    font-family: Georgia, serif;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+.vmv-card-featured .vmv-number {
+    color: rgba(255, 255, 255, .17);
+}
+
+.vmv-card h3 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    margin: 0 0 16px;
+}
+
+.vmv-card-featured h3 {
+    color: #ffffff;
+}
+
+.vmv-card p {
+    color: #6c766d;
+    font-size: 14px;
+    line-height: 1.9;
+    margin: 0;
+}
+
+.vmv-card-featured p {
+    color: #e1e9e0;
+}
+
+/* BOTTOM ACCENT */
+
+.vmv-card-line {
+    position: absolute;
+    left: 32px;
+    bottom: 0;
+    width: 48px;
+    height: 4px;
+    background: #c49b45;
+    transition: width .35s ease;
+}
+
+.vmv-card:hover .vmv-card-line {
+    width: calc(100% - 64px);
+}
+
+/* TABLET */
+
+@media (max-width: 950px) {
+    .vmv-section {
+        padding: 80px 5%;
+    }
+
+    .vmv-grid {
+        gap: 18px;
+    }
+
+    .vmv-card {
+        padding: 30px 23px 35px;
+        min-height: 350px;
+    }
+
+    .vmv-card h3 {
+        font-size: 22px;
+    }
+
+    .vmv-number {
+        right: 20px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+    .vmv-section {
+        padding: 65px 6%;
+    }
+
+    .vmv-heading {
+        margin-bottom: 35px;
+    }
+
+    .vmv-heading h2 {
+        font-size: 35px;
+    }
+
+    .vmv-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+
+    .vmv-card {
+        min-height: auto;
+        padding: 30px 27px 38px;
+    }
+
+    .vmv-card h3 {
+        font-size: 24px;
+    }
+
+    .vmv-card p {
+        font-size: 14px;
+    }
+
+    .vmv-number {
+        top: 30px;
+        right: 27px;
+    }
+}
+
+
+
+/* ==========================================
+   OUR CORE BUSINESS
+========================================== */
+
+.core-business-section {
+    width: 100%;
+    padding: 105px 6%;
+    background: #ffffff;
+    box-sizing: border-box;
+}
+
+.core-business-container {
+    max-width: 1400px;
+    margin: auto;
+}
+
+/* HEADING */
+
+.core-business-heading {
+    max-width: 720px;
+    margin: 0 auto 65px;
+    text-align: center;
+}
+
+.core-business-eyebrow {
+    color: #52734d;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.core-business-heading h2 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(38px, 4.5vw, 54px);
+    line-height: 1.15;
+    margin: 15px 0;
+}
+
+.core-business-heading h2 span {
+    color: #b18a36;
+}
+
+.core-business-divider {
+    width: 65px;
+    height: 4px;
+    background: #c49b45;
+    margin: 20px auto;
+}
+
+.core-business-heading p {
+    max-width: 620px;
+    margin: auto;
+    color: #68736a;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+/* BUSINESS GRID */
+
+.business-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 22px;
+}
+
+/* BUSINESS CARD */
+
+.business-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 360px;
+    padding: 32px 25px 25px;
+    background: #fbfcf9;
+    border: 1px solid #e8ece5;
+    border-radius: 8px;
+    box-sizing: border-box;
+    overflow: hidden;
+    transition: all .35s ease;
+}
+
+.business-card:hover {
+    transform: translateY(-9px);
+    background: #ffffff;
+    border-color: #c5a45d;
+    box-shadow: 0 20px 45px rgba(24, 57, 35, .09);
+}
+
+.business-card-top {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+/* ICON */
+
+.business-icon {
+    width: 65px;
+    height: 65px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #315e31;
+    background: #edf3e9;
+    border-radius: 50%;
+    transition: all .35s ease;
+}
+
+.business-icon svg {
+    width: 39px;
+    height: 39px;
+}
+
+.business-card:hover .business-icon {
+    color: #ffffff;
+    background: #174b2c;
+    transform: rotate(-5deg);
+}
+
+.business-number {
+    color: #c5cfc1;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 27px;
+    font-weight: 700;
+}
+
+/* TEXT */
+
+.business-card h3 {
+    color: #173d27;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 22px;
+    line-height: 1.3;
+    margin: 0 0 13px;
+}
+
+.business-card > p {
+    color: #707970;
+    font-size: 14px;
+    line-height: 1.85;
+    margin: 0 0 25px;
+}
+
+/* CARD FOOTER */
+
+.business-card-footer {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+    margin-top: auto;
+    padding-top: 17px;
+    border-top: 1px solid #e7ebe4;
+    color: #52734d;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+}
+
+.business-arrow {
+    color: #b18a36;
+    font-size: 22px;
+    transition: transform .3s ease;
+}
+
+.business-card:hover .business-arrow {
+    transform: translate(4px, -4px);
+}
+
+/* BOTTOM COMMITMENT */
+
+.core-business-bottom {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 55px;
+    padding: 30px 35px;
+    background: #173d27;
+    border-radius: 7px;
+}
+
+.bottom-label {
+    color: #d6b45e;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.core-business-bottom h3 {
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 25px;
+    margin: 9px 0 0;
+}
+
+.core-business-bottom > p {
+    max-width: 330px;
+    color: #e0e9df;
+    font-size: 14px;
+    line-height: 1.8;
+    margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 1050px) {
+    .business-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .business-card {
+        min-height: 330px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 600px) {
+    .core-business-section {
+        padding: 70px 6%;
+    }
+
+    .core-business-heading {
+        margin-bottom: 38px;
+    }
+
+    .core-business-heading h2 {
+        font-size: 36px;
+    }
+
+    .core-business-heading p {
+        font-size: 14px;
+    }
+
+    .business-grid {
+        grid-template-columns: 1fr;
+        gap: 17px;
+    }
+
+    .business-card {
+        min-height: 300px;
+        padding: 27px 24px 23px;
+    }
+
+    .business-card-top {
+        margin-bottom: 25px;
+    }
+
+    .business-card h3 {
+        font-size: 23px;
+    }
+
+    .core-business-bottom {
+        align-items: flex-start;
+        flex-direction: column;
+        padding: 27px 23px;
+        gap: 12px;
+        margin-top: 35px;
+    }
+
+    .core-business-bottom h3 {
+        font-size: 22px;
+    }
+}
+
+
+/* =====================================
+   GROWING TANZANIA'S CASHEW POTENTIAL
+===================================== */
+
+.cashew-potential-section {
+    width: 100%;
+    min-height: 420px;
+    position: relative;
+    background-image:
+        linear-gradient(
+            90deg,
+            rgba(5, 35, 17, 0.94) 0%,
+            rgba(5, 35, 17, 0.78) 38%,
+            rgba(5, 35, 17, 0.20) 100%
+        ),
+        url("{% static 'images/shamba.jpg' %}");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+}
+
+.cashew-potential-overlay {
+    width: 100%;
+    padding: 75px 6%;
+    box-sizing: border-box;
+}
+
+.cashew-potential-container {
+    max-width: 1400px;
+    width: 100%;
+    margin: auto;
+}
+
+.potential-eyebrow {
+    display: inline-block;
+    color: #e0bd69;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    margin-bottom: 22px;
+}
+
+.cashew-potential-container h2 {
+    max-width: 700px;
+    color: #ffffff;
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: clamp(42px, 5vw, 65px);
+    font-weight: 700;
+    line-height: 1.12;
+    margin: 0;
+}
+
+.cashew-potential-container h2 span {
+    display: block;
+    color: #e3bd60;
+}
+
+.potential-gold-line {
+    width: 75px;
+    height: 4px;
+    background: #d6ad45;
+    margin: 27px 0;
+}
+
+.cashew-potential-container p {
+    max-width: 590px;
+    color: #f1f4ef;
+    font-size: 16px;
+    line-height: 1.85;
+    margin: 0;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+    .cashew-potential-section {
+        min-height: 370px;
+        background-position: 60% center;
+    }
+
+    .cashew-potential-overlay {
+        padding: 65px 6%;
+    }
+
+    .cashew-potential-container h2 {
+        font-size: 46px;
+    }
+
+    .cashew-potential-container p {
+        font-size: 15px;
+        max-width: 480px;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 480px) {
+    .cashew-potential-section {
+        min-height: 390px;
+        background-image:
+            linear-gradient(
+                90deg,
+                rgba(5, 35, 17, 0.94) 0%,
+                rgba(5, 35, 17, 0.78) 70%,
+                rgba(5, 35, 17, 0.48) 100%
+            ),
+            url("{% static 'images/shamba.jpg' %}");
+        background-position: 62% center;
+    }
+
+    .cashew-potential-overlay {
+        padding: 55px 7%;
+    }
+
+    .potential-eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .cashew-potential-container h2 {
+        font-size: 39px;
+    }
+
+    .cashew-potential-container p {
+        font-size: 14px;
+        line-height: 1.8;
+    }
+}
+
+</style>
+
+
+{% endblock %}
